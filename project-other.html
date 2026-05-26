@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Robo Cart & Star Tracker | Harakh Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="project-detail.css"/>
+</head>
+<body>
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>HP<span class="logo-bracket">/&gt;</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+        <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="pd-hero">
+    <div class="pd-hero-bg" style="background-image: url('Photos/Robo Cart & Star Tracker/1-Robo Cart.jpg')"></div>
+    <div class="pd-hero-overlay"></div>
+    <div class="pd-hero-content">
+      <a href="index.html#projects" class="pd-back">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        Back to Projects
+      </a>
+      <span class="pd-category">Robotics & Controls</span>
+      <h1 class="pd-title">Robo Cart, Star Tracker<br/><span class="gradient-text">&amp; Custom Mechanisms</span></h1>
+      <p class="pd-subtitle">Autonomous navigation · Precision tracking · Custom 3D printed mechanisms</p>
+    </div>
+  </div>
+
+  <div class="pd-body">
+    <div class="pd-container">
+
+      <div class="pd-overview">
+        <div class="pd-overview-text">
+          <h2>Project Overview</h2>
+          <p>A collection of robotics and mechatronics builds including an autonomous Robo Cart with line-following and obstacle avoidance, a precision Star Tracker for astrophotography with stepper motor-driven equatorial mount, and an Inverse Pendulum Balancing system using PID control on a microcontroller.</p>
+          <p>All projects featured custom 3D printed structural components, designed from scratch in CAD and fabricated in-house. These projects demonstrate the full mechatronics stack: mechanical design, electronics, firmware, and control theory.</p>
+        </div>
+        <div class="pd-tech-stack">
+          <h3>Technologies Used</h3>
+          <div class="pd-tech-grid">
+            <div class="pd-tech-item"><span>🤖</span> ABB / Fanuc Robots</div>
+            <div class="pd-tech-item"><span>🖨️</span> 3D Printing</div>
+            <div class="pd-tech-item"><span>⚡</span> Arduino / Teensy</div>
+            <div class="pd-tech-item"><span>🧮</span> PID Control</div>
+            <div class="pd-tech-item"><span>🌠</span> Stepper Motors</div>
+            <div class="pd-tech-item"><span>🐍</span> Python / C++</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pd-highlights">
+        <div class="pd-highlight-card">
+          <div class="pd-h-icon">🚗</div>
+          <h4>Robo Cart</h4>
+          <p>Autonomous cart with line following, obstacle detection, and wireless control capabilities.</p>
+        </div>
+        <div class="pd-highlight-card">
+          <div class="pd-h-icon">🌠</div>
+          <h4>Star Tracker</h4>
+          <p>Precision equatorial mount driven by stepper motors to compensate for Earth's rotation during long-exposure astrophotography.</p>
+        </div>
+        <div class="pd-highlight-card">
+          <div class="pd-h-icon">⚖️</div>
+          <h4>Inverse Pendulum</h4>
+          <p>Self-balancing inverted pendulum using real-time IMU feedback and PID control algorithm on a Teensy microcontroller.</p>
+        </div>
+        <div class="pd-highlight-card">
+          <div class="pd-h-icon">🔩</div>
+          <h4>Custom Parts</h4>
+          <p>Every structural component designed in CAD and 3D printed — brackets, mounts, gears, housings.</p>
+        </div>
+      </div>
+
+      <div class="pd-gallery-section">
+        <h2>Project Gallery</h2>
+        <div class="pd-gallery pd-gallery--grid-3">
+            <div class="pd-gallery-item pd-gallery-item--large">
+              <img src="Photos/Robo Cart & Star Tracker/1-Robo Cart.jpg" alt="Robo Cart" loading="lazy"/>
+              <div class="pd-gallery-overlay"><span>Robo Cart</span></div>
+            </div>
+            <div class="pd-gallery-item">
+              <img src="Photos/Robo Cart & Star Tracker/2-Robo Cart.jpg" alt="Robo Cart Close-up" loading="lazy"/>
+              <div class="pd-gallery-overlay"><span>Robo Cart Detail</span></div>
+            </div>
+            <div class="pd-gallery-item">
+              <img src="Photos/Robo Cart & Star Tracker/3-Star Tracker.jpg" alt="Star Tracker" loading="lazy"/>
+              <div class="pd-gallery-overlay"><span>Star Tracker</span></div>
+            </div>
+            <div class="pd-gallery-item">
+              <img src="Photos/Robo Cart & Star Tracker/4-Inverse Pendulum.jpg" alt="Inverse Pendulum" loading="lazy"/>
+              <div class="pd-gallery-overlay"><span>Inverse Pendulum</span></div>
+            </div>
+        </div>
+      </div>
+
+      <div class="pd-nav-footer">
+        <a href="project-3d-models.html" class="pd-next-btn">
+          Next Project: 3D Models &amp; Scanning
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><span class="logo-bracket">&lt;</span>HP<span class="logo-bracket">/&gt;</span></div>
+      <p class="footer-text">Harakh Patel &copy; 2025</p>
+    </div>
+  </footer>
+  <script src="project-detail.js"></script>
+</body>
+</html>

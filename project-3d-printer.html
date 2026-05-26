@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Custom 3D Printer | Harakh Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="project-detail.css"/>
+</head>
+<body>
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>HP<span class="logo-bracket">/&gt;</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+        <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="pd-hero">
+    <div class="pd-hero-bg" style="background-image: url('Photos/Custom 3D Printer/1-3D printer.jpg')"></div>
+    <div class="pd-hero-overlay"></div>
+    <div class="pd-hero-content">
+      <a href="index.html#projects" class="pd-back">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        Back to Projects
+      </a>
+      <span class="pd-category">Hardware Build</span>
+      <h1 class="pd-title">Custom 3D Printer<br/><span class="gradient-text">From Scratch</span></h1>
+      <p class="pd-subtitle">Direct drive extruder · Hot-swappable hotend · Custom toolhead · Klipper firmware</p>
+    </div>
+  </div>
+
+  <div class="pd-body">
+    <div class="pd-container">
+
+      <div class="pd-overview">
+        <div class="pd-overview-text">
+          <h2>Project Overview</h2>
+          <p>Designed and built a fully custom 3D printer from the ground up — not a kit, not a clone. Every part was either custom-designed in CAD or carefully selected for performance. The printer features a direct drive extruder system for better filament control, a hot-swappable hotend/toolhead for rapid material changes, a custom slide-on fan duct and shroud for optimised part cooling, and runs on Klipper firmware for advanced motion control and input shaping.</p>
+          <p>This project combined mechanical design, electronics integration, firmware configuration, and iterative prototyping — a true mechatronics challenge.</p>
+        </div>
+        <div class="pd-tech-stack">
+          <h3>Technologies Used</h3>
+          <div class="pd-tech-grid">
+            <div class="pd-tech-item"><span>🖨️</span> FDM / FFF Printing</div>
+            <div class="pd-tech-item"><span>📐</span> Fusion 360</div>
+            <div class="pd-tech-item"><span>⚙️</span> Klipper Firmware</div>
+            <div class="pd-tech-item"><span>🔧</span> Direct Drive</div>
+            <div class="pd-tech-item"><span>🔌</span> Electronics</div>
+            <div class="pd-tech-item"><span>🐍</span> Python Macros</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pd-highlights">
+        <div class="pd-highlight-card">
+          <div class="pd-h-icon">🔩</div>
+          <h4>Direct Drive Extruder</h4>
+          <p>Custom-designed direct drive system for improved retraction control and flexible filament compatibility.</p>
+        </div>
+        <div class="pd-highlight-card">
+          <div class="pd-h-icon">🔥</div>
+          <h4>Hot-Swappable Hotend</h4>
+          <p>Tool-free hotend swap system allowing rapid nozzle/material changes without downtime.</p>
+        </div>
+        <div class="pd-highlight-card">
+          <div class="pd-h-icon">💨</div>
+          <h4>Custom Fan Duct</h4>
+          <p>Aerodynamically optimised fan duct and shroud for maximum part cooling efficiency.</p>
+        </div>
+        <div class="pd-highlight-card">
+          <div class="pd-h-icon">⚡</div>
+          <h4>Klipper Firmware</h4>
+          <p>Advanced firmware with input shaping, pressure advance, and real-time tuning via web interface.</p>
+        </div>
+      </div>
+
+      <div class="pd-gallery-section">
+        <h2>Project Gallery</h2>
+        <div class="pd-gallery pd-gallery--grid-3">
+          <div class="pd-gallery-item pd-gallery-item--large">
+            <img src="Photos/Custom 3D Printer/1-3D printer.jpg" alt="3D Printer - Main View" loading="lazy"/>
+            <div class="pd-gallery-overlay"><span>Main Build</span></div>
+          </div>
+          <div class="pd-gallery-item">
+            <img src="Photos/Custom 3D Printer/3-Hot Swapable Design.jpg" alt="3D Printer - Side View" loading="lazy"/>
+            <div class="pd-gallery-overlay"><span>Side Profile</span></div>
+          </div>
+          <div class="pd-gallery-item">
+            <img src="Photos/Custom 3D Printer/2-Hotend.jpg" alt="3D Printer - Detail" loading="lazy"/>
+            <div class="pd-gallery-overlay"><span>Extruder Detail</span></div>
+          </div>
+          <div class="pd-gallery-item">
+            <img src="Photos/Custom 3D Printer/4-Mainboard.jpg" alt="3D Printer - Close up" loading="lazy"/>
+            <div class="pd-gallery-overlay"><span>Toolhead Close-up</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pd-nav-footer">
+        <a href="project-cardboard.html" class="pd-next-btn">
+          Next Project: Cardboard Handling Machine
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><span class="logo-bracket">&lt;</span>HP<span class="logo-bracket">/&gt;</span></div>
+      <p class="footer-text">Harakh Patel &copy; 2025</p>
+    </div>
+  </footer>
+  <script src="project-detail.js"></script>
+</body>
+</html>
