@@ -1,0 +1,21 @@
+<svg width="740" height="740" viewBox="0 0 740 740" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CSWP SolidWorks Professional badge">
+  <defs>
+    <linearGradient id="outerGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a3b72"/>
+      <stop offset="100%" stop-color="#0d4f8b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="370" cy="370" r="360" fill="url(#outerGrad)"/>
+  <circle cx="370" cy="370" r="310" fill="#ffffff"/>
+  <path d="M60 370 a310 310 0 0 0 620 0 v200 h-620z" fill="#d51f26"/>
+  <circle cx="370" cy="240" r="150" fill="none" stroke="#0f4a8c" stroke-width="18"/>
+  <circle cx="370" cy="240" r="100" fill="none" stroke="#0f4a8c" stroke-width="14"/>
+  <circle cx="316" cy="238" r="14" fill="#0f4a8c"/>
+  <text x="370" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#0f4a8c">Dassault</text>
+  <text x="370" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="36" fill="#0f4a8c">Systèmes</text>
+  <text x="370" y="386" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="90" font-weight="800" fill="#ffffff">DESIGN</text>
+  <path id="bottom-arc" d="M140 530 A250 250 0 0 0 600 530" fill="none"/>
+  <text font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">
+    <textPath xlink:href="#bottom-arc" startOffset="50%" text-anchor="middle">SOLIDWORKS PROFESSIONAL</textPath>
+  </text>
+</svg>
